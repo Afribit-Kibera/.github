@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-24T16:21:10+00:00",
+  "generated_at": "2026-12-02T00:18:08+00:00",
   "scope": "Public project repositories only; excludes .github and private source. Forks are excluded from language, activity and contributor aggregates.",
   "showcased_projects": 10,
   "public_repositories": 7,
@@ -29,10 +29,10 @@
       "html_url": "https://github.com/Afribit-Kibera/Afribit-Wifi",
       "fork": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-09T15:51:23Z",
+      "pushed_at": "2026-11-30T09:11:32Z",
       "project": "3 West Satenet",
       "languages": {
-        "TypeScript": 812854,
+        "TypeScript": 866762,
         "Python": 253220,
         "JavaScript": 103317,
         "RouterOS Script": 87748,
@@ -81,13 +81,13 @@
       "html_url": "https://github.com/Afribit-Kibera/Website",
       "fork": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-12T14:43:23Z",
+      "pushed_at": "2026-11-30T15:21:19Z",
       "project": "Website & Bitcoin Studio",
       "languages": {
-        "TypeScript": 679378,
+        "TypeScript": 755463,
         "JavaScript": 120664,
         "CSS": 72790,
-        "PLpgSQL": 6590
+        "PLpgSQL": 7964
       }
     },
     {
@@ -118,7 +118,7 @@
     }
   ],
   "languages": {
-    "TypeScript": 5161280,
+    "TypeScript": 5291273,
     "JavaScript": 299166,
     "Python": 253220,
     "CSS": 115152,
@@ -126,7 +126,7 @@
     "HTML": 54759,
     "PowerShell": 36124,
     "Shell": 32763,
-    "PLpgSQL": 23537,
+    "PLpgSQL": 24911,
     "Java": 3116,
     "Dockerfile": 1393,
     "Procfile": 15
@@ -160,10 +160,6 @@
     "unavailable_repositories": [],
     "method": "Default-branch non-merge commits by committer date; UTC Sunday weeks; all authors included",
     "weeks": [
-      {
-        "week": "2026-09-06",
-        "commits": 19
-      },
       {
         "week": "2026-09-13",
         "commits": 2
@@ -206,7 +202,11 @@
       },
       {
         "week": "2026-11-22",
-        "commits": 0
+        "commits": 6
+      },
+      {
+        "week": "2026-11-29",
+        "commits": 1
       }
     ],
     "repositories": [
@@ -214,13 +214,13 @@
         "repository": "taka-sats",
         "project": "Taka Sats",
         "commits": [
-          16,
           0,
           0,
           86,
           16,
           4,
           2,
+          0,
           0,
           0,
           0,
@@ -235,7 +235,6 @@
           0,
           0,
           0,
-          0,
           3,
           0,
           0,
@@ -243,6 +242,7 @@
           0,
           6,
           0,
+          6,
           0
         ]
       },
@@ -250,8 +250,8 @@
         "repository": "tools",
         "project": "Afribitools",
         "commits": [
-          0,
           2,
+          0,
           0,
           0,
           0,
@@ -286,7 +286,6 @@
         "repository": "Website",
         "project": "Website & Bitcoin Studio",
         "commits": [
-          3,
           0,
           0,
           8,
@@ -297,7 +296,8 @@
           0,
           4,
           0,
-          0
+          0,
+          1
         ]
       },
       {
