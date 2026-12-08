@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T00:18:08+00:00",
+  "generated_at": "2026-12-08T17:08:55+00:00",
   "scope": "Public project repositories only; excludes .github and private source. Forks are excluded from language, activity and contributor aggregates.",
   "showcased_projects": 10,
   "public_repositories": 7,
@@ -29,12 +29,12 @@
       "html_url": "https://github.com/Afribit-Kibera/Afribit-Wifi",
       "fork": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-30T09:11:32Z",
+      "pushed_at": "2026-12-07T23:50:15Z",
       "project": "3 West Satenet",
       "languages": {
-        "TypeScript": 866762,
-        "Python": 253220,
-        "JavaScript": 103317,
+        "TypeScript": 874546,
+        "Python": 253340,
+        "JavaScript": 104555,
         "RouterOS Script": 87748,
         "HTML": 32379,
         "PowerShell": 21152,
@@ -118,9 +118,9 @@
     }
   ],
   "languages": {
-    "TypeScript": 5291273,
-    "JavaScript": 299166,
-    "Python": 253220,
+    "TypeScript": 5299057,
+    "JavaScript": 300404,
+    "Python": 253340,
     "CSS": 115152,
     "RouterOS Script": 87748,
     "HTML": 54759,
@@ -160,10 +160,6 @@
     "unavailable_repositories": [],
     "method": "Default-branch non-merge commits by committer date; UTC Sunday weeks; all authors included",
     "weeks": [
-      {
-        "week": "2026-09-13",
-        "commits": 2
-      },
       {
         "week": "2026-09-20",
         "commits": 0
@@ -207,6 +203,10 @@
       {
         "week": "2026-11-29",
         "commits": 1
+      },
+      {
+        "week": "2026-12-06",
+        "commits": 3
       }
     ],
     "repositories": [
@@ -215,11 +215,11 @@
         "project": "Taka Sats",
         "commits": [
           0,
-          0,
           86,
           16,
           4,
           2,
+          0,
           0,
           0,
           0,
@@ -234,7 +234,6 @@
         "commits": [
           0,
           0,
-          0,
           3,
           0,
           0,
@@ -243,14 +242,15 @@
           6,
           0,
           6,
-          0
+          0,
+          3
         ]
       },
       {
         "repository": "tools",
         "project": "Afribitools",
         "commits": [
-          2,
+          0,
           0,
           0,
           0,
@@ -287,7 +287,6 @@
         "project": "Website & Bitcoin Studio",
         "commits": [
           0,
-          0,
           8,
           0,
           0,
@@ -297,7 +296,8 @@
           4,
           0,
           0,
-          1
+          1,
+          0
         ]
       },
       {
